@@ -2,7 +2,7 @@
 //
 
 #include <iostream>
-#include "alumne1.h"
+#include "oriol1.h"
 using namespace std;
 
 
@@ -54,7 +54,7 @@ void mostrarempat(char guanyador)
 
 void mostrarperdedor(char guanyador)
 {
-    cout << "A la proxima sera, no perdis la esperança" << guanyador << "!" << endl;
+    cout << "A la proxima sera, no perdis la esperanÃ§a" << guanyador << "!" << endl;
 }
 
 void mostrarResultatFinal(int puntsX, int puntsO)
